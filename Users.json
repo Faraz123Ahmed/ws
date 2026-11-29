@@ -1,0 +1,19 @@
+{
+  "Users":[
+    {
+  "userid":"imran",
+  "age":21,
+  "address":"karachi"
+    
+  },
+ {
+  "userid":"ahmed",
+  "age":22,
+  "address":"Lahore"
+    
+  }
+    
+
+  ]
+ 
+}
